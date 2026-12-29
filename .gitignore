@@ -1,0 +1,74 @@
+# Local toolchains and machine settings
+/.android-sdk/
+/.flutter-sdk/
+local.properties
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+*.swp
+/.aws/
+/.codex/
+/.agents/
+
+# Flutter and Dart (commit pubspec.lock)
+.dart_tool/
+.flutter-plugins*
+.pub-cache/
+.pub/
+coverage/
+android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java
+
+# Android, Gradle and CMake (commit the Gradle wrappers)
+.gradle/
+.kotlin/
+.cxx/
+.externalNativeBuild/
+build/
+captures/
+*.hprof
+*.log
+hs_err_pid*
+
+# Packages and local distribution archives
+/dist/
+*.apk
+*.idsig
+*.aab
+*.apks
+*.zip
+*.tar.gz
+*.symbols
+*.map.json
+
+# Signing keys, credentials and environment overrides
+.env
+.env.*
+!.env.example
+key.properties
+keystore.properties
+signing.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+google-services.json
+*service-account*.json
+*firebase-adminsdk*.json
+
+# Local speech models, recordings and database dumps
+/models/
+ggml-*.bin
+*.gguf
+/recordings/
+*.wav
+*.m4a
+*.opus
+*.pcm
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
